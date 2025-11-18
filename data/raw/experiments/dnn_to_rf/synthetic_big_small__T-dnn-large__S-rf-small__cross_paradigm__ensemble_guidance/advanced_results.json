@@ -1,0 +1,63 @@
+{
+  "config": {
+    "dataset": "synthetic_big",
+    "dataset_size": "small",
+    "teacher_kind": "dnn",
+    "teacher_size": "large",
+    "student_kind": "rf",
+    "student_size": "small",
+    "mode": "cross_paradigm",
+    "test_size": 0.2,
+    "random_state": 42,
+    "use_uncertainty_loss": false,
+    "temperature": 3.0,
+    "num_teachers": 1,
+    "curriculum_stages": 1,
+    "federated_clients": 1,
+    "stream_processing": false,
+    "feature_distillation": true,
+    "cross_paradigm_method": "ensemble_guidance",
+    "paradigm_transfer_weight": 0.3,
+    "cv_folds": 5,
+    "experiment_id": "exp_1755000337"
+  },
+  "dataset_info": {
+    "name": "synthetic_big_small",
+    "task": "multiclass",
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "train_size": 8000,
+  "test_size": 2000,
+  "teacher_paradigm": "neural",
+  "student_paradigm": "tree_based",
+  "is_cross_paradigm": true,
+  "cross_paradigm_method": "ensemble_guidance",
+  "paradigm_knowledge_types": [
+    "probabilities"
+  ],
+  "paradigm_compatibility_score": 0.6,
+  "teacher_train_time": 507.1089708805084,
+  "student_train_time": 0.5031869411468506,
+  "student_pred_time": 0.02898883819580078,
+  "teacher_accuracy": 0.8695,
+  "teacher_f1_weighted": 0.8695446121458129,
+  "teacher_f1_macro": 0.8695375249389169,
+  "teacher_log_loss": 0.5775410517795857,
+  "teacher_mean_entropy": 0.12966492486642617,
+  "teacher_entropy_std": 0.24228024384993285,
+  "student_accuracy": 0.8715,
+  "student_f1_weighted": 0.8716924048844671,
+  "student_f1_macro": 0.8716830273188665,
+  "student_log_loss": 0.6483114611543337,
+  "student_kl_divergence": 0.3827821367011773,
+  "student_teacher_student_agreement": 0.9805,
+  "student_confidence_correlation": 0.7587615391989836,
+  "student_mean_entropy": 1.1146161903052807,
+  "student_entropy_std": 0.16338760618834722
+}
